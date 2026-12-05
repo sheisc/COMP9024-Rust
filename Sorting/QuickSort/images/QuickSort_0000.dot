@@ -1,0 +1,14 @@
+digraph QuickSort { 
+Array [shape=none, margin=0, label=< 
+<table border="0" cellborder="1" cellspacing="0" cellpadding="0"> 
+<tr> 
+<td width="80" height="80" bgcolor="white">[0]=30</td> 
+<td width="80" height="80" bgcolor="white">[1]=50</td> 
+<td width="80" height="80" bgcolor="white">[2]=20</td> 
+<td width="80" height="80" bgcolor="white">[3]=10</td> 
+<td width="80" height="80" bgcolor="white">[4]=60</td> 
+<td width="80" height="80" bgcolor="white">[5]=40</td> 
+</tr> 
+</table> 
+  >]; 
+} 

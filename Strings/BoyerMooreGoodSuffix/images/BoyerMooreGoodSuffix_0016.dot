@@ -1,0 +1,147 @@
+digraph BoyerMooreGoodSuffix { 
+Array [shape=none, margin=0, label=< 
+<table border="0" cellborder="1" cellspacing="0" cellpadding="0"> 
+<tr> 
+<td width="30" height="30" bgcolor="white">m=4, n=16</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">index i</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">1</td> 
+<td width="30" height="30" bgcolor="white">2</td> 
+<td width="30" height="30" bgcolor="white">3</td> 
+<td width="30" height="30" bgcolor="white">4</td> 
+<td width="30" height="30" bgcolor="white">5</td> 
+<td width="30" height="30" bgcolor="white">6</td> 
+<td width="30" height="30" bgcolor="white">7</td> 
+<td width="30" height="30" bgcolor="white">8</td> 
+<td width="30" height="30" bgcolor="white">9</td> 
+<td width="30" height="30" bgcolor="white">10</td> 
+<td width="30" height="30" bgcolor="white">11</td> 
+<td width="30" height="30" bgcolor="white">12</td> 
+<td width="30" height="30" bgcolor="white">13</td> 
+<td width="30" height="30" bgcolor="white">14</td> 
+<td width="30" height="30" bgcolor="white">15</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">text[i+j]</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">c</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">d</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">b</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">b</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="green">b</td> 
+<td width="30" height="30" bgcolor="yellow">a</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">i=12, j=2</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">pattern[j]</td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="green">b</td> 
+<td width="30" height="30" bgcolor="yellow">a</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">index j</td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">1</td> 
+<td width="30" height="30" bgcolor="white">2</td> 
+<td width="30" height="30" bgcolor="white">3</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="gray">shiftTable[]</td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="gray"> 3 </td> 
+<td width="30" height="30" bgcolor="gray"> 3 </td> 
+<td width="30" height="30" bgcolor="gray"> 3 </td> 
+<td width="30" height="30" bgcolor="gray"> 2 </td> 
+<td width="30" height="30" bgcolor="gray"> 1 </td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="gray">index</td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="gray"> 0 </td> 
+<td width="30" height="30" bgcolor="gray"> 1 </td> 
+<td width="30" height="30" bgcolor="gray"> 2 </td> 
+<td width="30" height="30" bgcolor="gray"> 3 </td> 
+<td width="30" height="30" bgcolor="gray"> 4 </td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="gray">longestBP[]</td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="gray"> 3 </td> 
+<td width="30" height="30" bgcolor="gray"> 3 </td> 
+<td width="30" height="30" bgcolor="gray"> 4 </td> 
+<td width="30" height="30" bgcolor="gray"> 4 </td> 
+</tr> 
+</table> 
+  >]; 
+} 

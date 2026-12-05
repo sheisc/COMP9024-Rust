@@ -1,5 +1,7 @@
 # BellmanFord's algorithm
 
+> **Rust port.** This is a Rust (std only) port of the original C project. Build with `make` (which runs `cargo build --release` and copies the binary to `./main`) or `cargo run`. src/Graph.c -> src/graph.rs, src/main.c -> src/main.rs. References to C files/line numbers below refer to the original C version.
+
 
 ### Introducton
 

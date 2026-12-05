@@ -1,0 +1,15 @@
+digraph CountSort { 
+Array [shape=none, margin=0, label=< 
+<table border="0" cellborder="1" cellspacing="0" cellpadding="0"> 
+<tr> 
+<td width="80" height="80" bgcolor="yellow">[0]=0</td> 
+<td width="80" height="80" bgcolor="yellow">[1]=0</td> 
+<td width="80" height="80" bgcolor="yellow">[2]=0</td> 
+<td width="80" height="80" bgcolor="yellow">[3]=0</td> 
+<td width="80" height="80" bgcolor="green">[4]=1</td> 
+<td width="80" height="80" bgcolor="yellow">[5]=2</td> 
+<td width="80" height="80" bgcolor="yellow">[6]=1</td> 
+</tr> 
+</table> 
+  >]; 
+} 

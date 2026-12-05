@@ -1,0 +1,11 @@
+digraph RBTree {
+"0x5555000000f0" [color=grey] [style=filled] [label="80_H=2"] 
+"0x5555000000f0" -> {"0x555500000120"} [label="L"]
+"0x5555000000f0" -> {"0x555500000180"} [label="R"]
+"0x555500000120" [color=grey] [style=filled] [label="60_H=1"] 
+"0x555500000180" [color=grey] [style=filled] [label="90_H=1"] 
+"0x555500000180" -> {"0x1"} [label="L"] [style=invis]
+"0x1" [style=invis]
+"0x555500000180" -> {"0x555500000150"} [label="R"]
+"0x555500000150" [color=orangered] [style=filled] [label="100_H=0"] 
+}

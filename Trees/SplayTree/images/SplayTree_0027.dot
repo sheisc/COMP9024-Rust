@@ -1,0 +1,11 @@
+digraph SplayTree {
+"0x5c38afd9a550"  [label="90"] 
+"0x5c38afd9a550" -> {"0x5c38afd9a3f0"} [label="L"]
+"0x5c38afd9a550" -> {"0x1"} [label="R"] [style=invis]
+"0x1" [style=invis]
+"0x5c38afd9a3f0"  [label="80"] 
+
+label="
+
+After SplayTreeDelete(100)"
+}

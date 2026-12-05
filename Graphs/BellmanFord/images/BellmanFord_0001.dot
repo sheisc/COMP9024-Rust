@@ -1,0 +1,15 @@
+digraph BellmanFord {
+"Node 0:10" -> {"Node 5:0"} [label="20"]
+"Node 1:INF" -> {"Node 0:10"} [label="-100"]
+"Node 2:INF" -> {"Node 1:INF"} [label="10"]
+"Node 3:INF" -> {"Node 2:INF"} [label="15"]
+"Node 4:15" -> {"Node 3:INF"} [label="20"]
+"Node 5:0" -> {"Node 0:10"} [label="10"]
+"Node 5:0" -> {"Node 4:15"} [label="15"]
+"Node 0:10"
+"Node 1:INF"
+"Node 2:INF"
+"Node 3:INF"
+"Node 4:15"
+"Node 5:0"
+}

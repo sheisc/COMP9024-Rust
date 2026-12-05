@@ -242,8 +242,7 @@ impl Lexer {
                     self.cur_char = self.next_char();
                     // It is a line comment "//" when two '/' found.
                     if token.kind == TK_DIV && self.cur_char == b'/' as i32 {
-                        // skip the comments between "//" and '\n'
-                        // (also stop at EOF; the C version would loop forever there)
+                        // skip the comments between "//" and '\n' (or the end of file)
                         loop {
                             self.cur_char = self.next_char();
                             if self.cur_char == b'\n' as i32 || self.cur_char == SCC_EOF {

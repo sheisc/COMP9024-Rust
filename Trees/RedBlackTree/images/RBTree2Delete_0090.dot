@@ -1,0 +1,6 @@
+digraph RBTree {
+
+label="
+
+After RBTreeDelete(): node 80"
+}

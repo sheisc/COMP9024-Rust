@@ -1,0 +1,23 @@
+digraph RBTree {
+"0x5555000000c0" -> {"0x555500000030"} [label="L"]
+"0x5555000000c0" -> {"0x555500000120"}  [label="R"]
+"0x555500000030" -> {"0x555500000060"} [label="L"]
+"0x555500000030" -> {"0x555500000090"}  [label="R"]
+"0x555500000120" -> {"0x555500000000"} [label="L"]
+"0x555500000120" -> {"0x555500000180"}  [label="R"]
+"0x555500000180" -> {"0x5555000000f0"} [label="L"]
+"0x555500000180" -> {"0x555500000150"}  [label="R"]
+"0x5555000000c0" [label="40"] [color=grey] [style=filled] [shape=box]
+"0x555500000030" [label="20"] [color=orangered] [style=filled] 
+"0x555500000060" [label="10"] [color=grey] [style=filled] 
+"0x555500000090" [label="30"] [color=grey] [style=filled] 
+"0x555500000120" [label="60"] [color=orangered] [style=filled] [shape=box]
+"0x555500000000" [label="50"] [color=grey] [style=filled] 
+"0x555500000180" [label="90"] [color=grey] [style=filled] 
+"0x5555000000f0" [label="70"] [color=orangered] [style=filled] [shape=box]
+"0x555500000150" [label="100"] [color=orangered] [style=filled] 
+
+label="
+
+After fixing the red-red violation at the grandchild of: node 70"
+}

@@ -1,0 +1,6 @@
+digraph RBTree {
+
+label="
+
+Before RBTreeInsert(): node 50"
+}

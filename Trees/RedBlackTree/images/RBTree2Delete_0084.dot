@@ -1,0 +1,11 @@
+digraph RBTree {
+"0x555500000180" -> {"0x5555000001b0"} [label="L"]
+"0x555500000180" -> {"0x1"}  [label="R"] [style=invis]
+"0x1" [style=invis]
+"0x555500000180" [label="90"] [color=grey] [style=filled] [shape=box]
+"0x5555000001b0" [label="80"] [color=orangered] [style=filled] 
+
+label="
+
+Propagate the double black upwards to: node 90"
+}

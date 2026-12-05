@@ -1,0 +1,7 @@
+digraph RBTree {
+"0x5555000001b0" [label="80"] [color=grey] [style=filled] 
+
+label="
+
+After RBTreeDelete(): node 90"
+}

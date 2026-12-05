@@ -1,0 +1,10 @@
+[package]
+name = "breadth_first_search"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "main"
+path = "src/main.rs"
+
+[dependencies]

@@ -1,0 +1,24 @@
+[package]
+name = "maze"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "main"
+path = "src/main.rs"
+
+[[bin]]
+name = "CounterLock"
+path = "src/bin/counter_lock.rs"
+
+[[bin]]
+name = "CounterNoLock"
+path = "src/bin/counter_no_lock.rs"
+
+[[bin]]
+name = "AccessImage"
+path = "src/bin/access_image.rs"
+
+[[bin]]
+name = "ASLR"
+path = "src/bin/aslr.rs"

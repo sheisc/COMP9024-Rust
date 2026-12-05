@@ -1,0 +1,76 @@
+digraph KMP { 
+Array [shape=none, margin=0, label=< 
+<table border="0" cellborder="1" cellspacing="0" cellpadding="0"> 
+<tr> 
+<td width="30" height="30" bgcolor="white">m=4, n=8</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">index i</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">1</td> 
+<td width="30" height="30" bgcolor="white">2</td> 
+<td width="30" height="30" bgcolor="white">3</td> 
+<td width="30" height="30" bgcolor="white">4</td> 
+<td width="30" height="30" bgcolor="white">5</td> 
+<td width="30" height="30" bgcolor="white">6</td> 
+<td width="30" height="30" bgcolor="white">7</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">text[7]</td> 
+<td width="30" height="30" bgcolor="white">d</td> 
+<td width="30" height="30" bgcolor="white">d</td> 
+<td width="30" height="30" bgcolor="white">c</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">b</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">c</td> 
+<td width="30" height="30" bgcolor="green">c</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">i=7, j=0</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">pattern[0]</td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="green">c</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+<td width="30" height="30" bgcolor="white">b</td> 
+<td width="30" height="30" bgcolor="white">a</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">index j</td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">1</td> 
+<td width="30" height="30" bgcolor="white">2</td> 
+<td width="30" height="30" bgcolor="white">3</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="gray"> lppsArr </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td border="0" width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="gray">0</td> 
+<td width="30" height="30" bgcolor="gray">0</td> 
+<td width="30" height="30" bgcolor="gray">0</td> 
+<td width="30" height="30" bgcolor="gray">0</td> 
+</tr> 
+</table> 
+  >]; 
+} 

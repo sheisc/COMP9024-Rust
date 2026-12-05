@@ -1,0 +1,17 @@
+digraph FordFulkersonMF {
+"Source" -> {"Node1"} [label="3/3"] [color=gray] 
+"Source" -> {"Node2"} [label="2/7"]
+"Node1" -> {"Node3"} [label="3/3"] [color=gray] 
+"Node1" -> {"Node4"} [label="2/4"]
+"Node2" -> {"Node1"} [label="2/5"]
+"Node2" -> {"Node4"} [label="0/3"]
+"Node3" -> {"Node4"} [label="1/3"]
+"Node3" -> {"Sink"} [label="2/2"] [color=gray] 
+"Node4" -> {"Sink"} [label="3/6"]
+"Source"
+"Node1"
+"Node2"
+"Node3"
+"Node4"
+"Sink"
+}

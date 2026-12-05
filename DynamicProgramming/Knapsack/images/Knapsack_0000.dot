@@ -1,0 +1,110 @@
+digraph Knapsack { 
+rankdir="LR"
+"(4,10)" -> {"(3,7)"} [label="500"]
+"(3,7)" -> {"(2,2)"} [label="200"]
+"(2,2)" -> {"(1,2)"} 
+"(1,2)" -> {"(0,0)"} [label="300"]
+"(3,7)" -> {"(2,7)"} 
+"(2,7)" -> {"(1,6)"} [label="200"]
+"(1,6)" -> {"(0,4)"} [label="300"]
+Array [shape=none, margin=0, label=< 
+<table border="0" cellborder="1" cellspacing="0" cellpadding="0"> 
+<tr> 
+<td width="30" height="30" bgcolor="white">weights</td> 
+<td width="30" height="30" bgcolor="white">values</td> 
+<td width="30" height="30" bgcolor="white">items/capacity</td> 
+<td width="30" height="30" bgcolor="gray">0</td> 
+<td width="30" height="30" bgcolor="gray">1</td> 
+<td width="30" height="30" bgcolor="gray">2</td> 
+<td width="30" height="30" bgcolor="gray">3</td> 
+<td width="30" height="30" bgcolor="gray">4</td> 
+<td width="30" height="30" bgcolor="gray">5</td> 
+<td width="30" height="30" bgcolor="gray">6</td> 
+<td width="30" height="30" bgcolor="gray">7</td> 
+<td width="30" height="30" bgcolor="gray">8</td> 
+<td width="30" height="30" bgcolor="gray">9</td> 
+<td width="30" height="30" bgcolor="gray">10</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="white"> </td> 
+<td width="30" height="30" bgcolor="gray"> 0 </td> 
+<td width="30" height="30" bgcolor="green">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="green">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">2</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+<td width="30" height="30" bgcolor="gray">1</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="green">300</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+<td width="30" height="30" bgcolor="green">300</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">1</td> 
+<td width="30" height="30" bgcolor="white">200</td> 
+<td width="30" height="30" bgcolor="gray">2</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">200</td> 
+<td width="30" height="30" bgcolor="green">300</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="green">500</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">5</td> 
+<td width="30" height="30" bgcolor="white">200</td> 
+<td width="30" height="30" bgcolor="gray">3</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">200</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="green">500</td> 
+<td width="30" height="30" bgcolor="white">700</td> 
+<td width="30" height="30" bgcolor="white">700</td> 
+<td width="30" height="30" bgcolor="white">700</td> 
+</tr> 
+<tr> 
+<td width="30" height="30" bgcolor="white">3</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="gray">4</td> 
+<td width="30" height="30" bgcolor="white">0</td> 
+<td width="30" height="30" bgcolor="white">200</td> 
+<td width="30" height="30" bgcolor="white">300</td> 
+<td width="30" height="30" bgcolor="white">500</td> 
+<td width="30" height="30" bgcolor="white">700</td> 
+<td width="30" height="30" bgcolor="white">800</td> 
+<td width="30" height="30" bgcolor="white">1000</td> 
+<td width="30" height="30" bgcolor="white">1000</td> 
+<td width="30" height="30" bgcolor="white">1000</td> 
+<td width="30" height="30" bgcolor="white">1000</td> 
+<td width="30" height="30" bgcolor="green">1000</td> 
+</tr> 
+</table> 
+  >]; 
+} 

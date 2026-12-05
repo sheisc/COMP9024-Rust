@@ -1,0 +1,14 @@
+digraph Stack {
+rankdir="LR";
+"0xfffffffffffffff8" -> "0x5d042e901260" [style=invis] 
+"0xfffffffffffffff8" [label="size=64, n=4"] 
+"0x5d042e901260" -> "0x5d042e901268" [style=invis] 
+"0x5d042e901260" [label="0"] [shape=box] 
+"0x5d042e901268" -> "0x5d042e901270" [style=invis] 
+"0x5d042e901268" [label="12"] [shape=box] 
+"0x5d042e901270" -> "0x5d042e901278" [style=invis] 
+"0x5d042e901270" [label="9"] [shape=box] 
+"0x5d042e901278" [label="15"] [shape=box] 
+"0xfffffffffffffff0" -> "0x5d042e901278" [color=orange] 
+"0xfffffffffffffff0" [label="top=3"] [shape=hexagon]
+}

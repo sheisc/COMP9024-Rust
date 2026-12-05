@@ -1,0 +1,4 @@
+digraph Stack {
+rankdir="LR";
+"0xfffffffffffffff8" [label="size=64, n=0"] 
+}

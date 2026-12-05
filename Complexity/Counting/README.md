@@ -251,7 +251,7 @@ Then, click **Run -> Start Debugging**
 |
 ├── src                  containing *.rs
 |   |
-│   |── main.c           algorithms with different complexities
+│   |── main.rs          algorithms with different complexities
 |
 └── .vscode              containing configuration files for Visual Studio Code
     |

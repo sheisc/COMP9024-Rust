@@ -1,0 +1,13 @@
+[package]
+name = "large_assignment"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+# Equivalent of '#define ADD_RIGHT_ASSOCIATIVITY' / '#define MUL_RIGHT_ASSOCIATIVITY' in the C version
+add_right_associativity = []
+mul_right_associativity = []
+
+[[bin]]
+name = "scc"
+path = "src/main.rs"

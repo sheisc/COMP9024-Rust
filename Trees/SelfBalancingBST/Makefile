@@ -25,6 +25,5 @@ clean:
 	cargo clean
 	rm -rf $(TARGET_EXE)
 	find ./images -name "*.dot" | xargs rm -f
-	find ./images -name "*.png" | xargs rm -f
 
 .PHONY: all view clean

@@ -31,6 +31,5 @@ clean:
 	cargo clean
 	rm -rf $(TARGET_EXE) $(TARGET_EXE).gif
 	find ./images -name "*.dot" | xargs rm -f
-	find ./images -name "*.png" | xargs rm -f
 
 .PHONY: all view normalize animation clean

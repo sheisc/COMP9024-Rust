@@ -15,7 +15,7 @@ DOT_FILES = $(shell find ./images -name "*.dot")
 # images/*.dot ---> images/*.png
 PNG_FILES = $(DOT_FILES:.dot=.png)
 
-# create a directory  
+# create a directory
 $(shell mkdir -p images)
 
 

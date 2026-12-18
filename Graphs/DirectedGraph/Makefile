@@ -1,7 +1,7 @@
 ####################################################################################
 # 				How to Use
 #
-# (1) Build the project (cargo build --release, then copy the binary to ./main)
+# (1) Build the project (cargo build, then copy the binary to ./main)
 #   make
 # (2) Run the executable
 #   ./main
@@ -13,8 +13,8 @@
 TARGET_EXE = main
 
 all:
-	cargo build --release
-	cp target/release/$(TARGET_EXE) ./$(TARGET_EXE)
+	cargo build
+	cp target/debug/$(TARGET_EXE) ./$(TARGET_EXE)
 
 view:
 	find . -name "*.png" | sort | xargs feh -g 720x540 &

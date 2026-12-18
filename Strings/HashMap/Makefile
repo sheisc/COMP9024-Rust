@@ -1,13 +1,13 @@
 # Rust port of COMP9024 Strings/HashMap
 #
-#   make        # cargo build --release && cp target/release/main ./main
+#   make        # cargo build && cp target/debug/main ./main
 #   ./main
 #   make clean
 
 TARGET_EXE = main
 
 all:
-	cargo build --release && cp target/release/main ./$(TARGET_EXE)
+	cargo build && cp target/debug/main ./$(TARGET_EXE)
 
 view:
 	find ./images -name "*.png" | sort | xargs feh -g 1280x720  &

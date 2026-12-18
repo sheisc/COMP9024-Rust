@@ -3,9 +3,9 @@ TARGET_EXE = main
 EXTRA_EXES = CounterLock CounterNoLock AccessImage ASLR
 
 all:
-	cargo build --release
-	cp target/release/$(TARGET_EXE) ./$(TARGET_EXE)
-	for e in $(EXTRA_EXES); do cp target/release/$$e ./$$e; done
+	cargo build
+	cp target/debug/$(TARGET_EXE) ./$(TARGET_EXE)
+	for e in $(EXTRA_EXES); do cp target/debug/$$e ./$$e; done
 
 game:
 	python3 MineSweeper.py

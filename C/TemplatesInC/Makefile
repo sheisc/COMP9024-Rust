@@ -14,8 +14,8 @@
 TARGET_EXE = main
 
 all:
-	cargo build --release
-	cp target/release/$(TARGET_EXE) ./$(TARGET_EXE)
+	cargo build
+	cp target/debug/$(TARGET_EXE) ./$(TARGET_EXE)
 
 run: all
 	./$(TARGET_EXE)

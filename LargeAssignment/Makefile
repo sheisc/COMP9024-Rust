@@ -35,8 +35,8 @@ all:
 	make scc
 
 scc:  $(RS_SRC_FILES)
-	cargo build --release
-	cp target/release/scc ./scc
+	cargo build
+	cp target/debug/scc ./scc
 
 compileOne: scc
 	./scc < ${SCC_SRC_FILE} > ${SCC_SRC_FILE}.s

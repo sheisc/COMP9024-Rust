@@ -16,8 +16,8 @@
 TARGET_EXE = main
 
 all:
-	cargo build --release
-	cp target/release/$(TARGET_EXE) ./$(TARGET_EXE)
+	cargo build
+	cp target/debug/$(TARGET_EXE) ./$(TARGET_EXE)
 
 view:
 	find . -name "*.png" -a -not -name  "*NodeState.png" -a -not -path "./target/*" | sort | xargs feh -g 720x540 &
